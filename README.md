@@ -7,10 +7,19 @@
  - The keyboard features two programmable encoders/knobs with push-buttons, an OLED screen and 12 Buttons/Swithces.
  - The main PCB requires a PRO MICRO format Controller Board (RP2040 Qwiic is used in this project). 
 
+### NEW: MACROPAD BROWSER APP
+[![ArmourGrade Macropad Browser App](Macropad-Browser-App/images/main-menu.png)](Macropad-Browser-App)
+
+ - Set up the keys, knobs, lights and screen in Microsoft Edge or Google Chrome, without programming.
+ - Pomodoro timer on the LED strip, your own screen savers from GIFs and videos, clock and weather.
+ - 99 ready-made layers for SolidWorks, KiCad, Altium, Excel, Photoshop, YouTube and more, with a word for every key on the screen.
+ - **[Download and user manual for first-time users](Macropad-Browser-App)**
+ - It comes with its own QMK firmware. It does not use VIA. The older firmware below still works without the app, or with VIA.
+
 ### YOUTUBE VIDEO CLICK ON PICTURE
 [![MacroPad](https://github.com/ArmourGrade/MacroPad-Mechanical-Keyboard/blob/main/Images%20Keyboard/P1140373.JPG?raw=true)](https://www.youtube.com/watch?v=CmnHtQ5szXs)
 ![MacroPad_Clear](https://github.com/ArmourGrade/MacroPad-Mechanical-Keyboard/blob/main/Images%20Keyboard/Keyboard_ON_DESK.jpg?raw=true) 
-### FIRMWARE SETUP
+### FIRMWARE SETUP (OLDER FIRMWARE, WITHOUT THE BROWSER APP)
 
 - The non via firmware is setup for my uses currently.
 - The OLED shows what each of the buttons does on the layer you are currently on.
